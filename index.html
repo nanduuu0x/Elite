@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="ELITE Mobile Shop offers the latest smartphones, genuine accessories, and fast mobile repair services in your local area."
+    />
+    <meta name="theme-color" content="#2563EB" />
+    <title>ELITE Mobile Shop | Premium Mobile Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader" aria-hidden="true">
+      <div class="loader-ring"></div>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">
+          <img src="elite_mobile_logo_1000x250.png" class="logo-img" alt="ELITE Mobile Shop" />
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#products">Products</a>
+          <a href="#accessories">Accessories</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Brands marquee: starts just below the navbar -->
+    <div class="brands-marquee" aria-hidden="false">
+      <div class="brands-track">
+        <span class="brand brand--apple">Apple</span>
+        <span class="brand brand--samsung">Samsung</span>
+        <span class="brand brand--xiaomi">Xiaomi</span>
+        <span class="brand brand--oneplus">OnePlus</span>
+        <span class="brand brand--google">Google Pixel</span>
+        <span class="brand brand--vivo">Vivo</span>
+        <span class="brand brand--oppo">Oppo</span>
+        <span class="brand brand--realme">Realme</span>
+        <span class="brand brand--motorola">Motorola</span>
+        <span class="brand brand--nokia">Nokia</span>
+        <span class="brand brand--sony">Sony</span>
+        <span class="brand brand--huawei">Huawei</span>
+        <span class="brand brand--asus">Asus</span>
+        <span class="brand brand--nothing">Nothing</span>
+        <span class="brand brand--tecno">Tecno</span>
+        <span class="brand brand--infinix">Infinix</span>
+        <span class="brand brand--iqoo">iQOO</span>
+        <span class="brand brand--honor">Honor</span>
+        <!-- duplicate for seamless loop -->
+        <span class="brand brand--apple">Apple</span>
+        <span class="brand brand--samsung">Samsung</span>
+        <span class="brand brand--xiaomi">Xiaomi</span>
+        <span class="brand brand--oneplus">OnePlus</span>
+        <span class="brand brand--google">Google Pixel</span>
+        <span class="brand brand--vivo">Vivo</span>
+        <span class="brand brand--oppo">Oppo</span>
+        <span class="brand brand--realme">Realme</span>
+        <span class="brand brand--motorola">Motorola</span>
+        <span class="brand brand--nokia">Nokia</span>
+      </div>
+    </div>
+
+    <button class="theme-toggle" aria-label="Toggle dark mode">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <a href="tel:+1234567890" class="floating-btn call" aria-label="Call us">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <button class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <main>
+      <section class="hero" id="home">
+        
+        
+        <div class="container hero-content reveal">
+          <p class="eyebrow">Premium Electronics Store</p>
+          <h1>Your Trusted Mobile Shop</h1>
+          <p>
+            Latest Smartphones, Genuine Accessories & Fast Mobile Repairs — all under one roof.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+          </div>
+          <div class="hero-highlights">
+            <div>
+              <strong>24/7</strong>
+              <span>Support</span>
+            </div>
+            <div>
+              <strong>1-Year</strong>
+              <span>Warranty</span>
+            </div>
+            <div>
+              <strong>Same-Day</strong>
+              <span>Repairs</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero-video-section">
+        <div class="hero-video-wrapper">
+          <video
+            class="hero-video"
+            src="Video Project.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Us</p>
+            <h2>Why customers choose ELITE Mobile Shop</h2>
+            <p>
+              We blend premium products, expert service, and honest advice to deliver an exceptional mobile experience.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card reveal">
+              <div class="icon-badge"><i class="fa-solid fa-medal"></i></div>
+              <h3>10+ Years Experience</h3>
+              <p>Serving the community with trusted mobile expertise for over a decade.</p>
+            </div>
+            <div class="about-card reveal">
+              <div class="icon-badge"><i class="fa-solid fa-shield-check"></i></div>
+              <h3>Genuine Products</h3>
+              <p>Only original devices and accessories sourced from verified suppliers.</p>
+            </div>
+            <div class="about-card reveal">
+              <div class="icon-badge"><i class="fa-solid fa-tags"></i></div>
+              <h3>Affordable Prices</h3>
+              <p>Competitive pricing for every budget, without compromising on quality.</p>
+            </div>
+            <div class="about-card reveal">
+              <div class="icon-badge"><i class="fa-solid fa-users"></i></div>
+              <h3>Trusted by Thousands</h3>
+              <p>Our loyal customers keep coming back for honest recommendations and reliable support.</p>
+            </div>
+            <div class="about-card reveal">
+              <div class="icon-badge"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <h3>Expert Technicians</h3>
+              <p>Skilled specialists handle screen, battery, and software issues with care.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Services</p>
+            <h2>Everything you need for your mobile device</h2>
+          </div>
+          <div class="card-grid">
+            <article class="service-card reveal">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <h3>Smartphone Sales</h3>
+              <p>Discover the latest flagship and budget-friendly models.</p>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <h3>Mobile Repair</h3>
+              <p>Quick diagnostics and reliable repairs for all major brands.</p>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-display"></i>
+              <h3>Screen Replacement</h3>
+              <p>Crystal-clear display replacement with precision fitting.</p>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-battery-full"></i>
+              <h3>Battery Replacement</h3>
+              <p>Fast battery swaps using premium-quality replacement cells.</p>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-gear"></i>
+              <h3>Software Update</h3>
+              <p>Keep your phone secure, smooth, and fully updated.</p>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-file-arrow-down"></i>
+              <h3>Data Transfer</h3>
+              <p>Seamlessly move your contacts, photos, and apps to a new phone.</p>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-headphones"></i>
+              <h3>Accessories</h3>
+              <p>Premium chargers, earbuds, speakers, and more.</p>
+            </article>
+            <article class="service-card reveal">
+              <i class="fa-solid fa-repeat"></i>
+              <h3>Phone Exchange</h3>
+              <p>Upgrade your device with an easy and affordable exchange program.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section product-carousel-section" id="products">
+        <div class="container">
+          <div class="section-heading reveal carousel-heading">
+            <div>
+              <p class="eyebrow">Featured Products</p>
+              <h2>Loud and clear.</h2>
+            </div>
+            <p class="subtext">Unparalleled choices for rich, high-quality sound.</p>
+          </div>
+
+          <div class="swiper product-swiper reveal">
+            <div class="swiper-wrapper">
+              <article class="swiper-slide product-card-mini">
+                <div class="card-media">
+                  <img src="photo-1736092271035-4017ceeb9636.avif" alt="AirTone Studio wireless speaker" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <p class="card-title">AirTone Studio</p>
+                  <p class="card-copy">Clear room-filling audio with refined aluminum polish.</p>
+                  <p class="card-price">$549</p>
+                  <div class="card-rating" aria-label="4.5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                  </div>
+                  <div class="color-options">
+                    <span class="color-dot color-dot--silver" aria-label="Silver option"></span>
+                    <span class="color-dot color-dot--midnight" aria-label="Midnight option"></span>
+                  </div>
+                  <div class="card-actions">
+                    <a href="#contact" class="btn btn-secondary">Add to Cart</a>
+                    <a href="#contact" class="btn btn-primary">Buy Now</a>
+                  </div>
+                </div>
+              </article>
+              <article class="swiper-slide product-card-mini">
+                <div class="card-media">
+                  <img src="photo-1773414422013-70c9b9c4d0f9.jpg" alt="Pulse Max premium earbuds" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <p class="card-title">Pulse Max</p>
+                  <p class="card-copy">Bass-rich earbuds with active noise balance.</p>
+                  <p class="card-price">$629</p>
+                  <div class="card-rating" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <div class="color-options">
+                    <span class="color-dot color-dot--white" aria-label="White option"></span>
+                    <span class="color-dot color-dot--black" aria-label="Black option"></span>
+                  </div>
+                  <div class="card-actions">
+                    <a href="#contact" class="btn btn-secondary">Add to Cart</a>
+                    <a href="#contact" class="btn btn-primary">Buy Now</a>
+                  </div>
+                </div>
+              </article>
+              <article class="swiper-slide product-card-mini">
+                <div class="card-media">
+                  <img src="photo-1773414422034-3229b3e017a6.avif" alt="Wave One headphone set" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <p class="card-title">Wave One</p>
+                  <p class="card-copy">Premium acoustic precision for studio-grade listening.</p>
+                  <p class="card-price">$699</p>
+                  <div class="card-rating" aria-label="4.5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                  </div>
+                  <div class="color-options">
+                    <span class="color-dot color-dot--graphite" aria-label="Graphite option"></span>
+                    <span class="color-dot color-dot--blue" aria-label="Blue option"></span>
+                  </div>
+                  <div class="card-actions">
+                    <a href="#contact" class="btn btn-secondary">Add to Cart</a>
+                    <a href="#contact" class="btn btn-primary">Buy Now</a>
+                  </div>
+                </div>
+              </article>
+              <article class="swiper-slide product-card-mini">
+                <div class="card-media">
+                  <img src="photo-1592832122594-c0c6bad718b1.avif" alt="Pixel Hush portable speaker" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <p class="card-title">Pixel Hush</p>
+                  <p class="card-copy">Smart sound tuned for life, quiet yet powerful.</p>
+                  <p class="card-price">$479</p>
+                  <div class="card-rating" aria-label="4.5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                  </div>
+                  <div class="color-options">
+                    <span class="color-dot color-dot--white" aria-label="White option"></span>
+                    <span class="color-dot color-dot--orange" aria-label="Orange option"></span>
+                  </div>
+                  <div class="card-actions">
+                    <a href="#contact" class="btn btn-secondary">Add to Cart</a>
+                    <a href="#contact" class="btn btn-primary">Buy Now</a>
+                  </div>
+                </div>
+              </article>
+              <article class="swiper-slide product-card-mini">
+                <div class="card-media">
+                  <img src="photo-1773414422164-eefdc240da58.avif" alt="SoundFlow Lite audio system" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <p class="card-title">SoundFlow Lite</p>
+                  <p class="card-copy">Balanced sound for every playlist and daily commute.</p>
+                  <p class="card-price">$399</p>
+                  <div class="card-rating" aria-label="4 out of 5 stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <div class="color-options">
+                    <span class="color-dot color-dot--pearl" aria-label="Pearl option"></span>
+                    <span class="color-dot color-dot--navy" aria-label="Navy option"></span>
+                  </div>
+                  <div class="card-actions">
+                    <a href="#contact" class="btn btn-secondary">Add to Cart</a>
+                    <a href="#contact" class="btn btn-primary">Buy Now</a>
+                  </div>
+                </div>
+              </article>
+              <article class="swiper-slide product-card-mini">
+                <div class="card-media">
+                  <img src="photo-1707438095940-1eee18e85400.avif" alt="Aurora Pro premium headphone" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <p class="card-title">Aurora Pro</p>
+                  <p class="card-copy">Luxe finish and immersive sound stage for music lovers.</p>
+                  <p class="card-price">$759</p>
+                  <div class="card-rating" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <div class="color-options">
+                    <span class="color-dot color-dot--graphite" aria-label="Graphite option"></span>
+                    <span class="color-dot color-dot--champagne" aria-label="Champagne option"></span>
+                  </div>
+                  <div class="card-actions">
+                    <a href="#contact" class="btn btn-secondary">Add to Cart</a>
+                    <a href="#contact" class="btn btn-primary">Buy Now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-button-prev" aria-label="Previous product"></div>
+            <div class="swiper-button-next" aria-label="Next product"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section accessories" id="accessories">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Accessories</p>
+            <h2>Level up your setup with premium accessories</h2>
+          </div>
+          <div class="accessories-marquee">
+            <div class="accessories-track">
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-plug"></i>
+                <h3>Chargers</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-headphones"></i>
+                <h3>Earphones</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-volume-high"></i>
+                <h3>Bluetooth Speakers</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-clock"></i>
+                <h3>Smart Watches</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-battery-half"></i>
+                <h3>Power Banks</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <h3>Mobile Covers</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Tempered Glass</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-cable-car"></i>
+                <h3>USB Cables</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-plug"></i>
+                <h3>Chargers</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-headphones"></i>
+                <h3>Earphones</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-volume-high"></i>
+                <h3>Bluetooth Speakers</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-clock"></i>
+                <h3>Smart Watches</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-battery-half"></i>
+                <h3>Power Banks</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <h3>Mobile Covers</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Tempered Glass</h3>
+              </article>
+              <article class="accessory-card reveal">
+                <i class="fa-solid fa-cable-car"></i>
+                <h3>USB Cables</h3>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why-us" id="why-us">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Why Choose Us</p>
+            <h2>Premium service with everyday value</h2>
+          </div>
+          <div class="card-grid why-grid">
+            <article class="feature-card reveal">
+              <i class="fa-solid fa-award"></i>
+              <h3>Genuine Products</h3>
+              <p>Every device and accessory is checked for authenticity and quality.</p>
+            </article>
+            <article class="feature-card reveal">
+              <i class="fa-solid fa-tag"></i>
+              <h3>Best Prices</h3>
+              <p>We offer competitive prices and regular promotions for our customers.</p>
+            </article>
+            <article class="feature-card reveal">
+              <i class="fa-solid fa-bolt"></i>
+              <h3>Fast Repair</h3>
+              <p>Quick-turnaround repairs with clear updates throughout the process.</p>
+            </article>
+            <article class="feature-card reveal">
+              <i class="fa-solid fa-file-contract"></i>
+              <h3>Warranty</h3>
+              <p>Enjoy dependable warranty support on eligible products and services.</p>
+            </article>
+            <article class="feature-card reveal">
+              <i class="fa-solid fa-comments"></i>
+              <h3>Friendly Support</h3>
+              <p>A helpful team ready to guide you from selection to after-sales care.</p>
+            </article>
+            <article class="feature-card reveal">
+              <i class="fa-solid fa-star"></i>
+              <h3>Quality Service</h3>
+              <p>Exceptional craftsmanship, attention to detail, and lasting results.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stats">
+        <div class="container stats-grid">
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="5000">0</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="10">0</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="8000">0</h3>
+            <p>Repairs Completed</p>
+          </div>
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="100">0</h3>
+            <p>Products Available</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Gallery</p>
+            <h2>A glimpse of our premium showroom</h2>
+          </div>
+          <div class="carousel reveal" aria-roledescription="carousel">
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Store interior" loading="lazy" /></div>
+              <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Mobile accessories display" loading="lazy" /></div>
+              <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="Premium smartphone display" loading="lazy" /></div>
+              <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80" alt="Repair workstation" loading="lazy" /></div>
+            </div>
+            <button class="carousel-btn prev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-btn next" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="carousel-dots" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="reviews">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Reviews</p>
+            <h2>What our happy customers say</h2>
+          </div>
+          <div class="card-grid review-grid">
+            <article class="review-card reveal">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Customer profile" loading="lazy" />
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>“The team gave me honest advice and helped me pick the perfect phone.”</p>
+              <h3>Sarah M.</h3>
+            </article>
+            <article class="review-card reveal">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Customer profile" loading="lazy" />
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>“Fast repair, clean service, and excellent pricing. I highly recommend them.”</p>
+              <h3>Daniel R.</h3>
+            </article>
+            <article class="review-card reveal">
+              <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=200&q=80" alt="Customer profile" loading="lazy" />
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p>“Premium experience from start to finish. Everything felt smooth and professional.”</p>
+              <h3>Meera K.</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section offers">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Special Offers</p>
+            <h2>Limited-time deals you don’t want to miss</h2>
+          </div>
+          <div class="card-grid offer-grid">
+            <article class="offer-card reveal">
+              <h3>Free Tempered Glass</h3>
+              <p>Buy any smartphone and receive a complimentary tempered glass protector.</p>
+            </article>
+            <article class="offer-card reveal">
+              <h3>Exchange Offer</h3>
+              <p>Upgrade to a new device with instant exchange value on your old phone.</p>
+            </article>
+            <article class="offer-card reveal">
+              <h3>Student Discount</h3>
+              <p>Exclusive student deals on selected phones and accessories.</p>
+            </article>
+            <article class="offer-card reveal">
+              <h3>Festival Sale</h3>
+              <p>Enjoy extra savings during our seasonal festival offers.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Common questions answered</h2>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item reveal">
+              <button class="faq-question">
+                Do you sell genuine products?
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Yes. Every device and accessory is sourced from trusted distributors and checked for authenticity.</p>
+              </div>
+            </article>
+            <article class="faq-item reveal">
+              <button class="faq-question">
+                How fast is your repair service?
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Most repairs are completed within a few hours depending on the issue and parts availability.</p>
+              </div>
+            </article>
+            <article class="faq-item reveal">
+              <button class="faq-question">
+                Do you offer warranties?
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Yes, selected products and services are covered by warranty for your peace of mind.</p>
+              </div>
+            </article>
+            <article class="faq-item reveal">
+              <button class="faq-question">
+                Can I exchange my old phone?
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Absolutely. We offer convenient exchange options with competitive valuation for eligible devices.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <p class="eyebrow">Contact Us</p>
+            <h2>Visit our STORE</h2>
+            <ul>
+              <li><i class="fa-solid fa-location-dot"></i> Gandhi Chowk,Mul</li>
+              <li><i class="fa-solid fa-phone"></i> 7387061290</li>
+              <li><i class="fa-solid fa-envelope"></i> support@elitemobile.com</li>
+              <li><i class="fa-solid fa-clock"></i> Mon-Sat: 9:00 AM - 8:00 PM</li>
+            </ul>
+            <form class="contact-form">
+              <input type="text" placeholder="Your Name" />
+              <input type="email" placeholder="Your Email" />
+              <textarea rows="4" placeholder="How can we help?"></textarea>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+          <div class="map-card reveal">
+            <iframe
+              title="ELITE Mobile Shop location"
+              src="https://www.google.com/maps/place/Elite+mobile+care+mul/@20.0671088,79.6736016,17.6z/data=!4m6!3m5!1s0x3a2cdf300a3a56b1:0xfb6d85b06dd09ab!8m2!3d20.0667893!4d79.6751054!16s%2Fg%2F11gb3y_jx3?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul>
+            <li>Smartphone Sales</li>
+            <li>Repair & Replacement</li>
+            <li>Accessories</li>
+            <li>Phone Exchange</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 ELITE Mobile Shop. All rights reserved.</p>
+          <p>Designed by TechNaH</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
